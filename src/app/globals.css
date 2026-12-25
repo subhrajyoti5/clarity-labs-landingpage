@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-surface: #f4f6fa;
+  --color-on-surface: #0e1320;
+  --color-on-surface-muted: #526074;
+  --color-surface-card: #ffffff;
+  --color-surface-subtle: #eaf0f8;
+  --color-outline: #dce2ec;
+  --color-outline-strong: #b8c4d6;
+  --color-primary: #14367d;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #e8eefc;
+  --color-secondary: #d97706;
+  --color-secondary-container: #fef3c7;
+  --color-on-secondary-container: #92400e;
+  --color-status-confirmed-bg: #e6f4f1;
+  --color-status-confirmed-ink: #0f766e;
+  --color-status-progress-ink: #b45309;
+  --color-status-cancelled-bg: #fee2e2;
+  --color-status-cancelled-ink: #b91c1c;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-roboto), system-ui, sans-serif;
+  }
+
+  ::selection {
+    background-color: #e8f0ee;
+    color: #1f4e46;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hairline-border {
+  border-color: var(--color-outline);
+}
+
+.card-interactive {
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-outline);
+  border-radius: 18px;
+  transition: border-color 150ms ease-out, background-color 150ms ease-out;
+}
+
+.card-interactive:hover {
+  border-color: var(--color-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
