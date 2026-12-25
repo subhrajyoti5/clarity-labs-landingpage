@@ -760,7 +760,9 @@ export default function MagicBento({
     >
       {items.map((item, i) => {
         const Visual =
-          typeof item.visual === "string" ? VISUALS[item.visual] : null;
+          typeof item.visual === "string" && item.visual in VISUALS
+            ? VISUALS[item.visual as BuiltInVisual]
+            : null;
         return (
           <div
             key={item.id ?? i}
