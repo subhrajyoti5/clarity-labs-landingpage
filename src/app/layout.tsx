@@ -18,11 +18,11 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Clarity Labs — Diagnostics, routed closer to you.",
+  title: "Clarity Labs | Diagnostics, routed closer to you.",
   description:
-    "A community pathology platform connecting patients with verified local labs—and giving technicians a calm web console to cluster pickups and cut unnecessary trips.",
+    "A community pathology platform connecting patients with verified local labs, and giving technicians a calm web console to cluster pickups and cut unnecessary trips.",
   openGraph: {
-    title: "Clarity Labs — Diagnostics, routed closer to you.",
+    title: "Clarity Labs | Diagnostics, routed closer to you.",
     description:
       "Community pathology platform with verified local labs, cluster-routed home collection, and private PDF reports.",
     type: "website",
@@ -32,13 +32,13 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Clarity Labs — Diagnostics, routed closer to you.",
+        alt: "Clarity Labs | Diagnostics, routed closer to you.",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Clarity Labs — Diagnostics, routed closer to you.",
+    title: "Clarity Labs | Diagnostics, routed closer to you.",
     description:
       "Verified local labs, transparent pricing, cluster-routed home collection, and private reports.",
     images: ["/og-image.jpg"],

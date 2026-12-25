@@ -387,7 +387,7 @@ function AutomationVisual() {
                 {s.label}
               </span>
               <span className="magic-bento__step-time">
-                {isDone ? s.time : isRunning ? s.activeNote : "—"}
+                {isDone ? s.time : isRunning ? s.activeNote : "--"}
               </span>
             </li>
           );

@@ -11,7 +11,7 @@ const ROUTING_NOTES = [
     icon: MapPin,
     title: "Walk-in discovery first",
     description:
-      "When a verified local lab is just down the street, patients see it clearly—making zero-dispatch lab visits an effortless default option.",
+      "When a verified local lab is just down the street, patients see it clearly, making zero-dispatch lab visits an effortless default option.",
   },
   {
     icon: Route,
