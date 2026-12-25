@@ -1,194 +1,137 @@
 ---
-name: "Vespera Diagnostics"
-description: "Editorial Clinical Luxury design system for a calm, minimal, and trustworthy consumer pathology and diagnostic laboratory booking platform."
+name: "Clarity Labs"
+description: "Editorial clinical design system for Clarity Labs, a calm, modern community pathology and diagnostic laboratory booking platform."
 ---
 
-# Vespera Diagnostics Design System
+# Clarity Labs Design System
 
 ## Overview
 
-Vespera Diagnostics is a consumer-focused pathology and diagnostic laboratory booking platform built around an **Editorial Clinical Luxury** aesthetic—calm, minimal, expensive, and trustworthy. Designed for mobile (390×844), it replaces noisy healthcare discount banners, hospital blues, and heavy drop shadows with warm alabaster surfaces, crisp 1px hairline borders, generous whitespace, and editorial serif typography paired with tabular monospace precision for clinical codes and pricing.
+Clarity Labs is a community pathology platform connecting patients with verified local diagnostic laboratories and coordinated sample collection teams. Its visual identity pairs **Cool Porcelain** surfaces (`#F4F6FA`), crisp `1px` slate hairline borders (`#DCE2EC`), deep obsidian navy ink (`#0E1320`), **Deep Cobalt Indigo** (`#14367D`) for primary actions and hero presence, and **Warm Amber** (`#D97706`) for subtle indicators and highlights.
 
 ## Colors
 
-The palette is anchored in warm alabaster (`#F7F5F0`), pure white flat cards (`#FFFFFF`) with 1px warm-stone hairline borders (`#E6E1D6`), deep charcoal ink (`#141716`), and deep botanical teal (`#1F4E46`) for primary clinical actions. Muted brass (`#B8925A`) is reserved for verified accreditation cues, active highlights, and subtle editorial rules. Semantic status pills pair soft tinted backgrounds with dark high-contrast inks.
-
 ```yaml
 colors:
-  surface: "#F7F5F0"
-  on-surface: "#141716"
-  on-surface-muted: "#5C635F"
+  surface: "#F4F6FA"
+  on-surface: "#0E1320"
+  on-surface-muted: "#526074"
   surface-card: "#FFFFFF"
-  on-surface-card: "#141716"
-  surface-subtle: "#F2F1EC"
-  on-surface-subtle: "#141716"
-  outline: "#E6E1D6"
-  outline-strong: "#C8C6C2"
-  primary: "#1F4E46"
+  on-surface-card: "#0E1320"
+  surface-subtle: "#EAF0F8"
+  on-surface-subtle: "#0E1320"
+  outline: "#DCE2EC"
+  outline-strong: "#B8C4D6"
+  primary: "#14367D"
   on-primary: "#FFFFFF"
-  primary-container: "#E8F0EE"
-  on-primary-container: "#1F4E46"
-  secondary: "#B8925A"
-  on-secondary: "#141716"
-  secondary-container: "#F6EFE4"
-  on-secondary-container: "#5E4111"
-  status-confirmed-bg: "#E7F2EE"
-  status-confirmed-ink: "#1E6B52"
+  primary-container: "#E8EEFC"
+  on-primary-container: "#14367D"
+  secondary: "#D97706"
+  on-secondary: "#FFFFFF"
+  secondary-container: "#FEF3C7"
+  on-secondary-container: "#92400E"
+  status-confirmed-bg: "#E6F4F1"
+  status-confirmed-ink: "#0F766E"
   status-progress-bg: "#FFFFFF"
-  status-progress-ink: "#9A6B26"
-  status-cancelled-bg: "#F8EAEB"
-  status-cancelled-ink: "#A63A3A"
-  skeleton-base: "#EFECE5"
-  skeleton-highlight: "#F9F8F4"
+  status-progress-ink: "#B45309"
+  status-cancelled-bg: "#FEE2E2"
+  status-cancelled-ink: "#B91C1C"
 ```
 
 ## Typography
 
-A three-font editorial system pairs **Newsreader** for calm, authoritative screen titles and editorial greetings, **Plus Jakarta Sans** for clean UI labels and clinical descriptions, and **IBM Plex Mono** with `tabular-nums` for prices (`₹450.00`), time slots, sample tracking codes, report versions (`v1`), and booking IDs.
+A clean two-font system built around **Roboto** (Variable) for display headlines, section titles, and UI copy, paired with **IBM Plex Mono** (`tabular-nums`) for sample codes, time slots, and technical cues.
 
 ```yaml
 typography:
   display-lg:
-    fontFamily: "Newsreader"
-    fontSize: 36px
-    fontWeight: 500
-    lineHeight: 42px
-    letterSpacing: -0.5px
+    fontFamily: "Roboto"
+    fontSize: 78px
+    fontWeight: 400
+    lineHeight: 1.04
+    letterSpacing: -0.02em
   display-lg-mobile:
-    fontFamily: "Newsreader"
-    fontSize: 28px
-    fontWeight: 500
-    lineHeight: 34px
-    letterSpacing: -0.4px
+    fontFamily: "Roboto"
+    fontSize: 48px
+    fontWeight: 400
+    lineHeight: 1.04
+    letterSpacing: -0.02em
   headline-lg:
-    fontFamily: "Newsreader"
+    fontFamily: "Roboto"
+    fontSize: 42px
+    fontWeight: 500
+    lineHeight: 1.12
+    letterSpacing: -0.025em
+  headline-md:
+    fontFamily: "Roboto"
     fontSize: 24px
     fontWeight: 500
-    lineHeight: 30px
-    letterSpacing: -0.3px
-  headline-md:
-    fontFamily: "Newsreader"
-    fontSize: 20px
-    fontWeight: 500
-    lineHeight: 26px
-    letterSpacing: -0.2px
+    lineHeight: 1.2
+    letterSpacing: -0.015em
   body-lg:
-    fontFamily: "Plus Jakarta Sans"
-    fontSize: 16px
-    fontWeight: 500
-    lineHeight: 24px
-    letterSpacing: -0.1px
+    fontFamily: "Roboto"
+    fontSize: 17px
+    fontWeight: 400
+    lineHeight: 1.65
   body-md:
-    fontFamily: "Plus Jakarta Sans"
-    fontSize: 14px
+    fontFamily: "Roboto"
+    fontSize: 15px
     fontWeight: 400
-    lineHeight: 20px
-    letterSpacing: 0px
+    lineHeight: 1.6
   body-sm:
-    fontFamily: "Plus Jakarta Sans"
+    fontFamily: "Roboto"
     fontSize: 13px
     fontWeight: 400
-    lineHeight: 18px
-    letterSpacing: 0px
-  label-lg:
-    fontFamily: "Plus Jakarta Sans"
-    fontSize: 14px
-    fontWeight: 600
-    lineHeight: 20px
-    letterSpacing: 0.1px
-  label-md:
-    fontFamily: "Plus Jakarta Sans"
-    fontSize: 12px
-    fontWeight: 600
-    lineHeight: 16px
-    letterSpacing: 0.2px
-  label-sm:
-    fontFamily: "Plus Jakarta Sans"
-    fontSize: 12px
-    fontWeight: 600
-    lineHeight: 14px
-    letterSpacing: 0.3px
-  mono-lg:
-    fontFamily: "IBM Plex Mono"
-    fontSize: 16px
-    fontWeight: 500
-    lineHeight: 22px
-    letterSpacing: 0px
-  mono-md:
-    fontFamily: "IBM Plex Mono"
-    fontSize: 13px
-    fontWeight: 500
-    lineHeight: 18px
-    letterSpacing: 0px
+    lineHeight: 1.5
   mono-sm:
     fontFamily: "IBM Plex Mono"
-    fontSize: 12px
+    fontSize: 11px
     fontWeight: 500
-    lineHeight: 16px
-    letterSpacing: 0.2px
+    lineHeight: 1.4
+    letterSpacing: 0.06em
 ```
 
-## Layout & Spacing
+## Layout & Surfaces
 
-Designed for a 390×844 mobile viewport with a strict 4/8/16/24/32 spacing rhythm. Generous outer padding (`24px` horizontal margins) and crisp `1px` hairline dividers (`#E6E1D6`) separate sections without nested card clutter.
-
-```yaml
-spacing:
-  xs: 4px
-  sm: 8px
-  md: 16px
-  lg: 24px
-  xl: 32px
-```
-
-## Elevation & Depth
-
-Strictly flat. Hierarchy is achieved through tonal contrast between the warm alabaster canvas (`#F7F5F0`) and pure white cards (`#FFFFFF`) bounded by `1px` hairline borders (`#E6E1D6`). Heavy drop shadows, glassmorphism blurs, and neon gradients are prohibited. The subtle floating bottom navigation bar uses a crisp `1px` hairline border with minimal, barely perceptible ambient lift.
+- Generous whitespace with a `max-w-6xl` container (`20px` to `32px` horizontal padding).
+- Sections are separated by crisp `1px` hairline borders (`#DCE2EC`).
+- **Elevation:** Mostly flat. Hierarchy relies on tonal contrast between `#F4F6FA` canvas and `#FFFFFF` cards, with subtle ambient light reserved for interactive MagicBento spotlights and the floating `GooeyNav` pill.
+- **Hero Treatment:** Framed full-width `14px` rounded deep cobalt-indigo card (`#14367D`) with layered radial lighting, a luminous ice-blue/porcelain horizon glow at the bottom center, and a fine `6px × 6px` fading halftone dot texture.
+- **Navigation:** Sticky `Navbar` with a masked vertical gradient blur (`backdrop-blur-md` + CSS `mask-image` linear fade) so there is zero hard cutoff edge, centering a light-theme `GooeyNav` pill (`Home`, `How it works`, `FAQ`).
 
 ## Shapes
 
-Cards use an `18px` corner radius (`rounded-card`) for a composed, tactile feel. Action CTAs, filter chips, and status pills use full pill radii (`9999px`). Form inputs and segmented controls use `12px` (`rounded-md`).
-
 ```yaml
 rounded:
-  sm: 8px
-  md: 12px
-  card: 18px
-  full: 9999px
+  badge: 6px
+  panel: 10px
+  cta: 13px
+  hero: 14px
+  bento: 20px
+  pill: 9999px
 ```
 
 ## Motion & Micro-interaction
 
-Transitions are quiet, measured, and strictly limited to opacity, color, and subtle transform—never animating layout geometry.
+- Respects `prefers-reduced-motion` globally.
+- Interactive transitions use smooth `150ms` to `220ms` ease-out color/border shifts.
+- **MagicBento (`HowItWorks`):** 4-column interactive light-theme grid (`glowColor="#14367D"`) featuring scrubbable report curves, interactive batch slot bars, continuously drifting collaborative cursors, sequential MRI diagnostic procedure status animation, orbiting hub packets, and privacy toggle indicators.
 
-```yaml
-motion:
-  state-change:
-    duration: 150ms
-    delay: 0ms
-    timingFunction: ease-out
-  surface-enter:
-    duration: 240ms
-    delay: 0ms
-    timingFunction: cubic-bezier(0.2, 0, 0, 1)
-```
+## Key Sections
 
-## Voice & Content Strategy
+1. **Navbar:** Brand wordmark (`Clarity Labs.` with amber period), `GooeyNav`, `Technician Portal`, and `Book a Test`.
+2. **Hero:** Framed cobalt-indigo card with centered headline, subcopy, `Book on Web`, and `Download Patient App`.
+3. **NetworkStrip:** Four-column capability strip (`Verified Local Labs`, `Home Collection & Lab Visit`, `Cluster-Routed Slots`, `Private PDF Reports`).
+4. **HowItWorks (`MagicBento`):** Interactive 6-card editorial bento showcase.
+5. **ProcessSection:** Three photographic editorial steps (`01 Find your lab`, `02 Choose your collection`, `03 Receive your report`).
+6. **LabNetworkSection (`BengalLabMap`):** API-key-free OpenStreetMap view centered on Purba Medinipur, West Bengal with custom cobalt-and-amber labeled lab pins.
+7. **TrustPrivacySection:** Centered editorial heading with a two-column hairline list of privacy commitments.
+8. **FaqSection (`#faq`):** Centered accordion answering core patient and booking questions.
+9. **FinalCtaSection:** Full-width cobalt-indigo closing banner with warm white typography.
+10. **Footer:** Minimal four-column hairline footer.
 
-- **Tone:** Calm, clinical, reassuring, and unhurried. Never use marketing hype, urgency timers, or discount percentages.
-- **Formatting:** Prices always use `₹` with two decimal places in `IBM Plex Mono` (`₹450.00`). Dates use `DD MMM YYYY` and time slots use `07:00 – 07:30 AM`.
-- **Negative Constraints:**
-  - Never use generic hospital blues, neon gradients, heavy drop shadows, or cluttered nested cards.
-  - Never use bright red warning triangles, cartoon/robot illustrations, or emoji icons.
-  - Use refined thin-stroke icons (`Material Symbols Outlined` at weight 300) and balanced negative space throughout.
+## Voice & Content Rules
 
-## Components
-
-Component implementations live as individual HTML sticker sheet files in
-`components/`. Each file contains the canonical, styled HTML components with
-`<!-- COMPONENT: name -->` comment markers. Read each file before use.
-
-- **Badge** → `@components/badge.html` — `badge-numeric`, `badge-dot`
-- **Button** → `@components/button.html` — `button-primary`, `button-icon`, `button-with-icon`
-- **Card** → `@components/card.html` — `card-elevated`, `card-action`, `card-interactive`, `card-interactive-2`
-- **Tabs** → `@components/tabs.html` — `tabs-horizontal`, `tabs-with-icon`
+- **Tone:** Calm, clear, trustworthy, and unhurried.
+- **Punctuation:** Avoid em dashes across all UI copy and metadata.
+- **No fake claims:** Avoid fabricated user counts, fake accreditation numbers, or unsupported security certifications.
